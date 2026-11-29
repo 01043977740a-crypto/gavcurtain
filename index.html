@@ -18,7 +18,7 @@
 {
   "@context": "https://schema.org",
   "@type": "HomeAndConstructionBusiness",
-  "name": "가-브 (가브커튼 · 가브 토탈인테리어)",
+  "name": "가-브커튼 (가브 토탈인테리어)",
   "alternateName": "가브커튼",
   "description": "서울 강동·송파·하남·수도권 커튼·블라인드 전문점. 20년 현장 경력 대표가 직접 방문해 mm 단위로 실측하고 현장에서 바로 견적을 드립니다.",
   "image": "images/hero.jpg",
@@ -307,6 +307,78 @@
   }
   .quote span{color:var(--wood);font-weight:700;}
 
+  /* ---------- total interior ---------- */
+  .interior{
+    position:relative;background:var(--charcoal);color:#EFE7DA;overflow:hidden;
+  }
+  .interior::before{
+    content:"";position:absolute;top:-180px;left:-160px;width:640px;height:640px;
+    background:radial-gradient(circle, rgba(164,118,74,.32), rgba(164,118,74,0) 68%);
+    pointer-events:none;
+  }
+  .interior>.container{position:relative;z-index:2;}
+  .interior-layout{
+    display:grid;grid-template-columns:0.86fr 1.14fr;
+    gap:clamp(34px,5vw,72px);align-items:start;
+  }
+  .interior .eyebrow{color:#D2AE7B;}
+  .interior-intro{position:sticky;top:104px;}
+  .interior-intro h2{
+    font-size:clamp(26px,3.2vw,38px);line-height:1.35;font-weight:700;
+    letter-spacing:-.02em;margin:0 0 18px;color:#fff;
+  }
+  .interior-lead{
+    font-size:15.5px;line-height:1.8;color:rgba(239,231,218,.72);margin:0 0 20px;
+  }
+  .interior-claim{
+    margin:0 0 26px;padding:15px 18px;border-radius:12px;
+    background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);
+    font-size:14.5px;line-height:1.75;color:rgba(239,231,218,.92);
+  }
+  .interior-claim strong{color:#E4C49A;font-weight:700;}
+  .process{list-style:none;margin:0 0 28px;padding:0;}
+  .process li{position:relative;padding:0 0 18px 36px;}
+  .process li:last-child{padding-bottom:0;}
+  .process li:not(:last-child)::before{
+    content:"";position:absolute;left:11px;top:26px;bottom:2px;width:1px;
+    background:rgba(228,196,154,.28);
+  }
+  .p-num{
+    position:absolute;left:0;top:0;width:23px;height:23px;border-radius:50%;
+    display:inline-flex;align-items:center;justify-content:center;
+    background:rgba(228,196,154,.16);color:#E4C49A;
+    font-size:11.5px;font-weight:700;
+  }
+  .p-body strong{display:block;font-size:14.5px;font-weight:600;color:#fff;line-height:1.5;}
+  .p-body em{display:block;font-style:normal;font-size:12.5px;color:rgba(239,231,218,.52);margin-top:2px;}
+  .interior .btn-primary{box-shadow:0 10px 26px rgba(0,0,0,.28);}
+  .interior-note{margin:13px 0 0;font-size:12.5px;line-height:1.7;color:rgba(239,231,218,.45);}
+
+  .interior-items{list-style:none;margin:0;padding:0;display:grid;gap:14px;}
+  .i-item{
+    background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.09);
+    border-radius:14px;padding:24px 26px;
+    transition:background .3s ease, border-color .3s ease, transform .3s ease;
+  }
+  .i-item:hover{background:rgba(255,255,255,.065);border-color:rgba(228,196,154,.34);transform:translateY(-3px);}
+  .i-top{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin-bottom:9px;}
+  .i-num{font-size:11.5px;font-weight:700;letter-spacing:.14em;color:#C9A470;}
+  .i-item h3{font-size:18.5px;font-weight:700;margin:0;color:#fff;letter-spacing:-.015em;}
+  .i-spec{
+    font-size:11.5px;font-weight:500;color:rgba(239,231,218,.62);
+    border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:2px 9px;
+    line-height:1.6;
+  }
+  .i-desc{margin:0;font-size:14.5px;line-height:1.75;color:rgba(239,231,218,.7);}
+  .i-meta{display:flex;flex-wrap:wrap;gap:5px 20px;margin-top:13px;font-size:12.5px;color:rgba(239,231,218,.55);}
+  .i-meta b{color:#E4C49A;font-weight:600;margin-right:7px;}
+
+  .card-more{
+    display:inline-flex;align-items:center;gap:6px;margin-top:12px;
+    font-size:13px;font-weight:600;color:var(--wood-deep);
+  }
+  .card-more:hover{text-decoration:underline;}
+
   /* ---------- gallery ---------- */
   .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
   .gallery-item{margin:0;}
@@ -464,15 +536,22 @@
   .mobile-bar{display:none;}
 
   /* ---------- responsive ---------- */
+  @media (max-width:1180px){
+    .nav{gap:18px;}
+    .nav a{font-size:13.5px;}
+  }
   @media (max-width:1080px){
-    .nav{gap:20px;}
-    .nav a{font-size:14px;}
+    .nav{gap:16px;}
+    .nav a{font-size:13.5px;}
     .header-phone{display:none;}
   }
   @media (max-width:960px){
     .nav,.btn-header{display:none;}
     .menu-toggle{display:block;}
     .card-grid{grid-template-columns:repeat(2,1fr);}
+    .interior-layout{grid-template-columns:1fr;gap:34px;}
+    .interior-intro{position:static;}
+    .interior-items{grid-template-columns:1fr 1fr;}
     .strength-grid{grid-template-columns:1fr;gap:16px;}
     .strength-item{padding:30px 26px;}
     .gallery-grid{grid-template-columns:1fr 1fr;}
@@ -502,6 +581,12 @@
     .section-head p{font-size:15px;}
     .card-grid{grid-template-columns:1fr;gap:14px;}
     .card{padding:24px 22px;}
+    .interior-items{grid-template-columns:1fr;gap:11px;}
+    .i-item{padding:21px 20px;}
+    .i-item h3{font-size:17.5px;}
+    .i-desc{font-size:14px;}
+    .interior .btn-primary{width:100%;}
+    .interior-note{font-size:12px;}
     .card h3{font-size:18px;}
     .gallery-grid{grid-template-columns:1fr;gap:26px;}
     .gallery-item:first-child .gallery-photo img{aspect-ratio:4/3;}
@@ -550,6 +635,7 @@
     </a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#price">대표 품목</a>
+      <a href="#interior">토탈인테리어</a>
       <a href="#strength">가브의 강점</a>
       <a href="#gallery">시공 사례</a>
       <a href="#faq">자주 묻는 질문</a>
@@ -569,6 +655,7 @@
 
 <div class="mobile-menu" id="mobileMenu">
   <a href="#price">대표 품목 &amp; 가격</a>
+  <a href="#interior">원스톱 토탈인테리어 시공</a>
   <a href="#strength">가브의 3대 강점</a>
   <a href="#gallery">실제 시공 사례</a>
   <a href="#faq">자주 묻는 질문</a>
@@ -664,6 +751,7 @@
         <p class="spec">도배 · 데코타일 · 폴딩도어 · 단열필름 · 방충망</p>
         <p class="desc">커튼 실측하러 간 김에 창호·벽·바닥까지 한 번에 보고 정리합니다. 공정이 겹치지 않게 일정을 맞춰 드립니다.</p>
         <div class="price custom"><strong>실측 후 맞춤 견적</strong></div>
+        <a class="card-more" href="#interior">5개 품목 자세히 보기 →</a>
       </article>
     </div>
 
@@ -671,6 +759,95 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
       <span>표기 금액은 최소 기준 참고 가격입니다. <strong>창 크기에 따라 실측 후 확정</strong>되며, 실측과 견적은 무료입니다.</span>
     </div>
+  </div>
+</section>
+
+<!-- ================= TOTAL INTERIOR ================= -->
+<section class="section interior" id="interior">
+  <div class="container interior-layout">
+    <div class="interior-intro">
+      <span class="eyebrow">Total Interior</span>
+      <h2>원스톱<br>토탈인테리어 시공</h2>
+      <p class="interior-lead">커튼 실측하러 간 그 자리에서 창가·벽·바닥까지 함께 봅니다. 집 전체를 뜯어고치는 공사가 아니어도 괜찮습니다. 필요한 부분만 골라 진행하세요.</p>
+      <p class="interior-claim">여러 업체 따로 부를 필요 없이, <strong>20년 현장 대표가 공정 순서대로 한 번에 조율·시공</strong>합니다.</p>
+      <ol class="process">
+        <li><span class="p-num">1</span><span class="p-body"><strong>폴딩도어 · 단열필름</strong><em>창호를 먼저 손봅니다</em></span></li>
+        <li><span class="p-num">2</span><span class="p-body"><strong>도배 · 데코타일</strong><em>벽과 바닥을 마감합니다</em></span></li>
+        <li><span class="p-num">3</span><span class="p-body"><strong>커튼 · 블라인드</strong><em>마감은 마지막에 답니다</em></span></li>
+      </ol>
+      <a class="btn btn-primary" href="https://naver.me/FIc7jhc1" target="_blank" rel="noopener">
+        토탈인테리어 1분 무료 견적
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <p class="interior-note">커튼만 하셔도, 부분 시공만 하셔도 됩니다. 실측·상담·견적은 무료입니다.</p>
+    </div>
+
+    <ul class="interior-items">
+      <li class="i-item">
+        <div class="i-top">
+          <span class="i-num">01</span>
+          <h3>도배</h3>
+          <span class="i-spec">실크 · 합지 벽지</span>
+        </div>
+        <p class="i-desc">들뜸 없이 깔끔하게 마감하는 게 먼저입니다. 커튼과 레일을 달기 전에 벽을 정리해 두면 마감선이 흐트러지지 않고, 원단과 어울리는 벽지 색도 실측 자리에서 함께 봅니다.</p>
+        <div class="i-meta">
+          <span><b>이런 때</b>입주·부분 도배, 오래된 벽지 교체</span>
+          <span><b>함께</b>커튼·레일 시공 전 바탕 마감</span>
+        </div>
+      </li>
+
+      <li class="i-item">
+        <div class="i-top">
+          <span class="i-num">02</span>
+          <h3>데코타일</h3>
+          <span class="i-spec">상가 · 사무실 · 주거 바닥</span>
+        </div>
+        <p class="i-desc">찍힘과 스크래치에 강해 내구성과 가성비가 좋은 바닥 교체. 철거 부담이 적어 시공이 빠르고, 상가·사무실이나 이사 전 집도 일정을 맞추기 쉽습니다.</p>
+        <div class="i-meta">
+          <span><b>이런 때</b>상가·사무실 바닥 교체, 낡은 바닥 위 시공</span>
+          <span><b>함께</b>도배와 같은 날 마감</span>
+        </div>
+      </li>
+
+      <li class="i-item">
+        <div class="i-top">
+          <span class="i-num">03</span>
+          <h3>폴딩도어</h3>
+          <span class="i-spec">거실 · 베란다 · 상가</span>
+        </div>
+        <p class="i-desc">닫으면 단열과 방풍, 열면 탁 트인 개방감. 거실과 베란다 사이 중문이나 상가 출입구를 공간 구조에 맞춰 설계합니다.</p>
+        <div class="i-meta">
+          <span><b>이런 때</b>거실·베란다 중문, 상가 출입구</span>
+          <span><b>함께</b>창호 공정을 가장 먼저</span>
+        </div>
+      </li>
+
+      <li class="i-item">
+        <div class="i-top">
+          <span class="i-num">04</span>
+          <h3>단열 · 열차단필름</h3>
+          <span class="i-spec">창호 기능성 필름</span>
+        </div>
+        <p class="i-desc">여름 냉방과 겨울 난방 효율을 함께 잡고 자외선과 시선은 막습니다. 유리 종류와 방향, 햇빛이 드는 시간을 보고 맞는 필름을 고릅니다.</p>
+        <div class="i-meta">
+          <span><b>이런 때</b>서향·남향 창, 결로·가구 변색 걱정</span>
+          <span><b>함께</b>폴딩도어와 같은 창호 공정</span>
+        </div>
+      </li>
+
+      <li class="i-item">
+        <div class="i-top">
+          <span class="i-num">05</span>
+          <h3>방충망</h3>
+          <span class="i-spec">미세 · 안전 · 롤방충망</span>
+        </div>
+        <p class="i-desc">촘촘한 미세방충망으로 미세먼지와 날벌레를 막고, 바람과 바깥 뷰는 그대로 살립니다. 낡은 틀은 보수하거나 새로 갈아 끼웁니다.</p>
+        <div class="i-meta">
+          <span><b>이런 때</b>방충망 교체, 미세먼지·벌레 걱정</span>
+          <span><b>함께</b>창호 공정 마무리</span>
+        </div>
+      </li>
+    </ul>
   </div>
 </section>
 
@@ -785,7 +962,7 @@
     <div class="section-head center">
       <span class="eyebrow">FAQ</span>
       <h2>자주 묻는 질문</h2>
-      <p>신청 전에 가장 많이 물으시는 다섯 가지입니다.</p>
+      <p>신청 전에 가장 많이 물으시는 여섯 가지입니다.</p>
     </div>
 
     <div class="faq-list">
@@ -821,6 +998,13 @@
         <summary><span class="q">Q5</span> 커튼과 토탈인테리어를 함께 할 수 있나요?<span class="faq-toggle" aria-hidden="true"></span></summary>
         <div class="faq-answer">
           <p>네, 가능합니다. 도배·데코타일·폴딩도어·단열필름·방충망까지 커튼과 같은 실측에서 함께 상담하고 시공합니다. 공정 순서와 일정이 겹치지 않게 맞춰 드리니, 이사·입주 전이라면 한 번에 문의하시는 편이 편합니다.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary><span class="q">Q6</span> 커튼만 하려는데 토탈인테리어도 꼭 해야 하나요?<span class="faq-toggle" aria-hidden="true"></span></summary>
+        <div class="faq-answer">
+          <p>아니요. 커튼·블라인드만 진행하셔도 됩니다. 도배·바닥·창호는 필요한 품목만 골라 부분 시공도 가능하고, 실측 때 상태를 보고 손볼 곳이 있으면 말씀만 드립니다. 구매를 권하지 않는 것은 토탈인테리어도 같습니다.</p>
         </div>
       </details>
     </div>
@@ -866,6 +1050,7 @@
           <h4>바로가기</h4>
           <ul>
             <li><a href="#price">대표 품목 &amp; 가격</a></li>
+            <li><a href="#interior">원스톱 토탈인테리어</a></li>
             <li><a href="#strength">가브의 3대 강점</a></li>
             <li><a href="#gallery">실제 시공 사진</a></li>
             <li><a href="#faq">자주 묻는 질문</a></li>
@@ -894,7 +1079,7 @@
 
     <div class="footer-info">
       <div class="row">
-        <span><strong>상호</strong> 가-브 (가브커튼 · 가브 토탈인테리어)</span>
+        <span><strong>상호</strong> 가-브커튼 (가브 토탈인테리어)</span>
         <span><strong>대표</strong> 김동남</span>
         <span><strong>사업자등록번호</strong> 212-21-78421</span>
       </div>
