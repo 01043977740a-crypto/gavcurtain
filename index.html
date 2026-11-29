@@ -322,7 +322,8 @@
     gap:clamp(34px,5vw,72px);align-items:start;
   }
   .interior .eyebrow{color:#D2AE7B;}
-  .interior-intro{position:sticky;top:104px;}
+  .interior-intro{align-self:stretch;}
+  .interior-intro-inner{position:sticky;top:104px;}
   .interior-intro h2{
     font-size:clamp(26px,3.2vw,38px);line-height:1.35;font-weight:700;
     letter-spacing:-.02em;margin:0 0 18px;color:#fff;
@@ -550,7 +551,7 @@
     .menu-toggle{display:block;}
     .card-grid{grid-template-columns:repeat(2,1fr);}
     .interior-layout{grid-template-columns:1fr;gap:34px;}
-    .interior-intro{position:static;}
+    .interior-intro-inner{position:static;}
     .interior-items{grid-template-columns:1fr 1fr;}
     .strength-grid{grid-template-columns:1fr;gap:16px;}
     .strength-item{padding:30px 26px;}
@@ -766,6 +767,7 @@
 <section class="section interior" id="interior">
   <div class="container interior-layout">
     <div class="interior-intro">
+      <div class="interior-intro-inner">
       <span class="eyebrow">Total Interior</span>
       <h2>원스톱<br>토탈인테리어 시공</h2>
       <p class="interior-lead">커튼 실측하러 간 그 자리에서 창가·벽·바닥까지 함께 봅니다. 집 전체를 뜯어고치는 공사가 아니어도 괜찮습니다. 필요한 부분만 골라 진행하세요.</p>
@@ -780,6 +782,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
       <p class="interior-note">커튼만 하셔도, 부분 시공만 하셔도 됩니다. 실측·상담·견적은 무료입니다.</p>
+      </div>
     </div>
 
     <ul class="interior-items">
