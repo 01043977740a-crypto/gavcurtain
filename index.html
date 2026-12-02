@@ -320,6 +320,11 @@
   }
   .pg-body h3{font-size:21px;font-weight:700;margin:0 0 12px;letter-spacing:-.015em;}
   .pg-body h3 em{font-style:normal;color:var(--wood-deep);}
+  .pg-basis{
+    display:inline-block;font-size:13px;font-weight:700;color:var(--wood-deep);line-height:1.5;
+    background:var(--sand);border:1px solid rgba(228,216,197,.9);border-radius:8px;
+    padding:6px 12px;margin:0 0 14px;
+  }
   .pg-lead{margin:0 0 18px;font-size:14.5px;line-height:1.75;color:var(--muted);}
   .pg-lead strong{color:var(--charcoal);font-weight:600;}
   .pg-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;}
@@ -773,14 +778,14 @@
     <div class="section-head">
       <span class="eyebrow">Price List</span>
       <h2>대표 품목 &amp; 참고 가격표</h2>
-      <p>아래 금액은 모두 <strong>1폭 기준 시작가</strong>입니다. 실측 때 원단과 샘플을 직접 대보고 고르실 수 있고, 창 크기와 원단·주름 방식에 따라 최종 금액이 달라집니다. 실측과 견적은 무료입니다.</p>
+      <p>아래 금액은 모두 <strong>1폭(140cm) 기준 시작가</strong>입니다. 광폭 원단도 1폭 140cm 소폭으로 환산해 같은 기준으로 계산합니다. 실측 때 원단과 샘플을 직접 대보고 고르실 수 있고, 창 크기와 주름 방식에 따라 최종 금액이 달라집니다. 실측과 견적은 무료입니다.</p>
     </div>
 
     <div class="card-grid">
       <article class="card">
         <span class="card-tag">풀세트</span>
         <h3>암막커튼 풀세트</h3>
-        <p class="spec">형상기억 가공 + 레일 포함 · 1폭 기준</p>
+        <p class="spec">형상기억 가공 + 레일 포함 · 1폭(140cm) 기준</p>
         <p class="desc">빛 차단과 단열을 함께 잡는 기본. 세탁 후에도 주름이 그대로 살아 있는 형상기억 원단으로 제작합니다.</p>
         <div class="price"><strong>55,000</strong> <span class="unit">원~ / 1폭</span></div>
       </article>
@@ -788,7 +793,7 @@
       <article class="card">
         <span class="card-tag">레일 포함</span>
         <h3>비침 없는 쉬폰 커튼</h3>
-        <p class="spec">나비주름 + 레일 포함 · 1폭 기준</p>
+        <p class="spec">나비주름 + 레일 포함 · 1폭(140cm) 기준</p>
         <p class="desc">낮에는 채광을 살리고, 밖에서는 속이 보이지 않는 도톰한 쉬폰. 나비주름으로 떨어지는 선이 깔끔합니다.</p>
         <div class="price"><strong>90,000</strong> <span class="unit">원~ / 1폭</span></div>
       </article>
@@ -829,7 +834,7 @@
 
     <div class="price-note">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
-      <span>표기 금액은 <strong>1폭 기준 시작가</strong>입니다. 창 크기(폭 수)와 원단·주름 방식에 따라 최종 금액이 달라지며, 블라인드·롤스크린은 창 크기로 실측 후 견적합니다. 실측과 견적은 무료입니다.</span>
+      <span>표기 금액은 <strong>1폭(140cm) 기준 시작가</strong>입니다. 광폭 원단도 140cm 소폭으로 환산해 계산하며, 창 크기(폭 수)와 주름 방식에 따라 최종 금액이 달라집니다. 블라인드·롤스크린은 창 크기로 실측 후 견적합니다. 실측과 견적은 무료입니다.</span>
     </div>
 
     <div class="price-guide">
@@ -840,10 +845,11 @@
       <div class="pg-body">
         <span class="pg-tag">가격 기준 안내</span>
         <h3>가격은 <em>1폭 기준</em>입니다</h3>
-        <p class="pg-lead">커튼 금액은 원단 <strong>1폭 기준</strong> 시작가입니다. 창에 맞춰 필요한 폭 수를 정하고 <strong>폭 수 × 1폭 단가</strong>로 견적합니다. 폭 수가 많을수록 원단과 봉제가 늘어납니다.</p>
+        <p class="pg-basis">1폭(140cm 기준 · 광폭 원단도 동일 환산)</p>
+        <p class="pg-lead">커튼 금액은 원단 <strong>1폭 140cm 기준</strong> 시작가입니다. 광폭 원단을 쓰는 넓은 창도 140cm 소폭으로 환산해 폭 수를 세고, <strong>폭 수 × 1폭 단가</strong>로 견적합니다. 폭 수가 많을수록 원단과 봉제가 늘어납니다.</p>
         <ul class="pg-list">
           <li><strong>쉬폰이 암막보다 비싼 이유</strong>프리미엄 도톰 쉬폰에 나비주름을 2배로 잡아, 같은 창에도 원단이 더 들어갑니다.</li>
-          <li><strong>거실 창 폭 3m 기준</strong>주름이 적으면 3폭, 풍성한 나비주름(2배)이면 5폭 안팎. 원단 폭과 주름 배수에 따라 달라집니다.</li>
+          <li><strong>거실 창 폭 3m 기준</strong>1폭 140cm로 환산하면 주름 배수에 따라 3~5폭. 풍성한 나비주름(2배)이면 5폭 안팎이 들어갑니다.</li>
           <li><strong>정확한 금액은 실측에서</strong>창 폭과 레일 길이를 재서 폭 수를 계산하고, 그 자리에서 견적을 드립니다.</li>
         </ul>
       </div>
